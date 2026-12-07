@@ -1,8 +1,15 @@
 {
   "item.christmas-mod.candy_cane": "Candy Cane",
   "item.christmas-mod.candy_cane_shard": "Candy Cane Shard",
+  "item.christmas-mod.gingerbread_stick": "Candy Cane Stick",
+  "block.christmas-mod.candy_cane_block": "Candy Cane Block",
+  "block.christmas-mod.candy_cane_ore": "Candy Cane Ore",
+  "block.christmas-mod.candy_cane_deepslate_ore": "Deepslate Candy Cane Ore",
+  "block.christmas-mod.gingerbread_log": "Gingerbread Log",
+  "block.christmas-mod.gingerbread_plank": "Gingerbread Plank",
   "creativemodetab.christmas-mod.items": "Christmas Items",
-  "creativemodetab.christmas-mod.blocks": "Christmas Blocks"
-
-
+  "creativemodetab.christmas-mod.ingredients": "Christmas Ingredients",
+  "creativemodetab.christmas-mod.tools": "Christmas Tools",
+  "creativemodetab.christmas-mod.blocks": "Christmas Blocks",
+  "creativemodetab.christmas-mod.foodstuffs": "Christmas Foodstuffs"
 }
