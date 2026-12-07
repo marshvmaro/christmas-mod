@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "christmas",
+  "key": {
+    "R": "christmas-mod:gingerbread_plank"
+  },
+  "pattern": [
+    "R",
+    "R"
+  ],
+  "result": {
+    "count": 4,
+    "id": "christmas-mod:gingerbread_stick"
+  }
+}

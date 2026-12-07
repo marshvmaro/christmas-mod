@@ -1,0 +1,5 @@
+// 26.1.2	-999999999-01-01T00:00:00	christmas-mod/Block Loot Tables
+5db64dbabd030c749fbea8dc054a411d9099b66a data/christmas-mod/loot_table/blocks/candy_cane_block.json
+98dcef1473c76025cae5934e79d4c108873b2c88 data/christmas-mod/loot_table/blocks/candy_cane_deepslate_ore.json
+a4556ce1500b88e6eb4e8abf1c46c39f5def591e data/christmas-mod/loot_table/blocks/candy_cane_ore.json
+e98bb7c441bb69870125b0ec0bb9eddc234e9c79 data/christmas-mod/loot_table/blocks/gingerbread_log.json

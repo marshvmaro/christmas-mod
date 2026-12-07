@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "christmas",
+  "ingredients": [
+    "christmas-mod:candy_cane_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "christmas-mod:candy_cane_shard"
+  }
+}
