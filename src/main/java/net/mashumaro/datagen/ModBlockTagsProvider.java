@@ -33,5 +33,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.GINGERBREAD_LOG)
                 .add(ModBlocks.GINGERBREAD_PLANK);
 
+        valueLookupBuilder(BlockTags.STAIRS).add(ModBlocks.GINGERBREAD_STAIRS);
+        valueLookupBuilder(BlockTags.SLABS).add(ModBlocks.GINGERBREAD_SLAB);
+
     }
 }

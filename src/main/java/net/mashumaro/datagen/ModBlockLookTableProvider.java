@@ -28,10 +28,13 @@ public class ModBlockLookTableProvider extends FabricBlockLootSubProvider {
 
         dropSelf(ModBlocks.CANDY_CANE_BLOCK);
         dropSelf(ModBlocks.GINGERBREAD_LOG);
+        dropSelf(ModBlocks.GINGERBREAD_WOOD);
+        dropSelf(ModBlocks.GINGERBREAD_STAIRS);
 
 
         add(ModBlocks.CANDY_CANE_ORE, createMultipleOreDrops(ModBlocks.CANDY_CANE_ORE, ModItems.CANDY_CANE_SHARD, 2, 6));
         add(ModBlocks.CANDY_CANE_DEEPSLATE_ORE, createMultipleOreDrops(ModBlocks.CANDY_CANE_DEEPSLATE_ORE, ModItems.CANDY_CANE_SHARD, 2, 6));
+        add(ModBlocks.GINGERBREAD_SLAB, this::createSlabItemTable);
 
 
 

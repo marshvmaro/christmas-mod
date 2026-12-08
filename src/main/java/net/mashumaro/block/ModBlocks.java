@@ -9,9 +9,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
@@ -31,8 +29,17 @@ public class ModBlocks {
     public static final Block GINGERBREAD_LOG = registerBlock("gingerbread_log",
             properties -> new Block(properties.strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.WOOD)));
+    public static final Block GINGERBREAD_WOOD = registerBlock("gingerbread_wood",
+            properties -> new Block(properties.strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.WOOD)));
     public static final Block GINGERBREAD_PLANK = registerBlock("gingerbread_plank",
             properties -> new Block(properties.strength(3.25f)
+                    .requiresCorrectToolForDrops().sound(SoundType.WOOD)));
+    public static final Block GINGERBREAD_STAIRS = registerBlock("gingerbread_stairs",
+            properties -> new StairBlock(ModBlocks.GINGERBREAD_PLANK.defaultBlockState(), properties.strength(3f)
+                    .requiresCorrectToolForDrops().sound(SoundType.WOOD)));
+    public static final Block GINGERBREAD_SLAB = registerBlock("gingerbread_slab",
+            properties -> new SlabBlock(properties.strength(3f)
                     .requiresCorrectToolForDrops().sound(SoundType.WOOD)));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {

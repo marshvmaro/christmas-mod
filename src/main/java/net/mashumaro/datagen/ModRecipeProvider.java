@@ -10,6 +10,7 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.crafting.CookingBookCategory;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
 
@@ -35,21 +36,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 oreBlasting(CHRISTMAS_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.CANDY_CANE, 0.25f, 100, "christmas");
 
                 nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.CANDY_CANE, RecipeCategory.BUILDING_BLOCKS, ModBlocks.CANDY_CANE_BLOCK);
-
-                shaped(RecipeCategory.MISC, ModBlocks.CANDY_CANE_ORE)
-                        .pattern("RRR")
-                        .pattern("RRR")
-                        .pattern("RRR")
-                        .define('R', ModItems.CANDY_CANE_SHARD)
+                shaped(RecipeCategory.MISC, ModItems.CANDY_CANE)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', ModItems.CANDY_CANE_SHARD)
                         .unlockedBy(getHasName(ModItems.CANDY_CANE_SHARD), has(ModItems.CANDY_CANE_SHARD))
                         .group("christmas")
-                        .save(output);
+                        .save(output, "candy_cane_from_shards");
 
                 shapeless(RecipeCategory.MISC, ModItems.CANDY_CANE_SHARD, 9)
-                        .requires(ModBlocks.CANDY_CANE_BLOCK)
-                        .unlockedBy(getHasName(ModBlocks.CANDY_CANE_BLOCK), has(ModBlocks.CANDY_CANE_BLOCK))
+                        .requires(ModItems.CANDY_CANE)
+                        .unlockedBy(getHasName(ModItems.CANDY_CANE), has(ModItems.CANDY_CANE))
                         .group("christmas")
-                        .save(output);
+                        .save(output, "candy_cane_shards_from_candy_cane");
 
                 shaped(RecipeCategory.MISC, ModItems.GINGERBREAD_STICK, 4)
                         .pattern("R")
@@ -59,14 +59,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("christmas")
                         .save(output);
 
-               /* shapeless(RecipeCategory.MISC, ModItems.CANDY_CANE_SHARD)
-                        .requires(ModItems.CANDY_CANE)
-                        .requires(ModItems.GINGERBREAD_STICK)
-                        .unlockedBy(getHasName(ModItems.GINGERBREAD_STICK), has(ModItems.GINGERBREAD_STICK))
-                        .unlockedBy(getHasName(ModItems.CANDY_CANE), has(ModItems.CANDY_CANE))
+                shaped(RecipeCategory.MISC, ModBlocks.GINGERBREAD_WOOD)
+                        .pattern("RR")
+                        .pattern("RR")
+                        .define('R',ModBlocks.GINGERBREAD_LOG)
+                        .unlockedBy(getHasName(ModBlocks.GINGERBREAD_LOG), has(ModBlocks.GINGERBREAD_LOG))
                         .group("christmas")
                         .save(output);
-                */
+
+                stairBuilder(ModBlocks.GINGERBREAD_STAIRS, Ingredient.of(ModBlocks.GINGERBREAD_PLANK))
+                        .unlockedBy(getHasName(ModBlocks.GINGERBREAD_PLANK), has(ModBlocks.GINGERBREAD_PLANK))
+                        .group("christmas")
+                        .save(output);
+
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GINGERBREAD_SLAB, ModBlocks.GINGERBREAD_PLANK);
             }
         };
     }

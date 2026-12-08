@@ -3,3 +3,5 @@ c7121a6d4ff6ad439bd77bb35b581624f7c50039 data/minecraft/tags/block/mineable/axe.
 03f014e67acf05160544ee5e929796ae77390adf data/minecraft/tags/block/mineable/pickaxe.json
 07274cc3f3bd5de993e8dff5e3f45dbfad320b9a data/minecraft/tags/block/needs_iron_tool.json
 3002524691fc5a9dbae200d152ed9d954c3936a0 data/minecraft/tags/block/needs_stone_tool.json
+5f0c556c5b1b520100fbe3491c57e366685f09d6 data/minecraft/tags/block/slabs.json
+fa6c9ef3df3a738adcc6c061805cb0f627884796 data/minecraft/tags/block/stairs.json

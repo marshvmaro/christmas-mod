@@ -19,7 +19,11 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createTrivialCube(ModBlocks.CANDY_CANE_ORE);
         blockModelGenerators.createTrivialCube(ModBlocks.CANDY_CANE_DEEPSLATE_ORE);
         blockModelGenerators.createTrivialCube(ModBlocks.GINGERBREAD_LOG);
-        blockModelGenerators.createTrivialCube(ModBlocks.GINGERBREAD_PLANK);
+        blockModelGenerators.createTrivialCube(ModBlocks.GINGERBREAD_WOOD);
+
+        blockModelGenerators.family(ModBlocks.GINGERBREAD_PLANK)
+                .stairs(ModBlocks.GINGERBREAD_STAIRS)
+                .slab(ModBlocks.GINGERBREAD_SLAB);
 
     }
 
@@ -28,5 +32,5 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.CANDY_CANE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.CANDY_CANE_SHARD, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.CANDY_CANE_DRINK, ModelTemplates.FLAT_ITEM);
-            }
+    }
 }
